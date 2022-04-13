@@ -150,17 +150,33 @@ git submodule init
 git submodule update
 ```
 
-# 9. 回退
+# 9. 回退及合并
 
+* rollback
 ```
 git log -10
 git reset xxx
 git push origin <branchname> --force
 ```
 
+* merge commits
+
+```
+git merge-base your_branch master
+... the commit ID will be printed out as a result. Or use 'git rebase -i HEAD~N' where n is the number of commits.
+git rebase -i <commit_ID_above>
+... replace "pick" in the input with "squash" to squash the commit.
+git push -f origin your_branch
+```
+
+
 # 10. 冲突解决
 
 ```
 git stash
 git stash pop
+
+# resolve conflict manually, add it 
+git rebase --continue
+
 ```
