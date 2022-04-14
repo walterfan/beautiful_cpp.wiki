@@ -139,15 +139,16 @@ git checkout tags/<tag_name>
 
 *  添加子模块
 ```  
-git submodule addhttps://chromium.googlesource.com/v8/v8.git
+git submodule add https://chromium.googlesource.com/v8/v8.git
 ```
 *  初始化子模块
 ```
 git submodule init
+
 ```
 *  修改子模块
 ```
-git submodule update
+git submodule update --init --recursive
 ```
 
 # 9. 回退及合并
