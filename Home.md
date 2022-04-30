@@ -1,2 +1,19 @@
 Welcome to the beautiful_cpp wiki!
 
+# Beautifule library
+
+* [boost](https://www.boost.org/)
+* [rapidjson](https://rapidjson.org/)
+* [poco](https://pocoproject.org/)
+* [yaml-cpp](https://github.com/jbeder/yaml-cpp)
+
+* [webrtc](https://chromium.googlesource.com/external/webrtc)
+* [libsrtp](https://github.com/cisco/libsrtp)
+
+# Good books
+
+* [Essential C++](essential-cpp)
+* [C++ Primer](cpp-primer)
+* [Effective C++](effective-cpp)
+* [More Effective C++](more-effective-cpp)
+* [Effective Modern C++](effective-modern-cpp)
