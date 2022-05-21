@@ -1,5 +1,9 @@
 Welcome to the beautiful_cpp wiki!
 
+# Modern C++ is different
+
+* [Functional Programming in C++](Functional-Programming-in-Cplusplus)
+
 # Beautifule library
 
 * [boost](https://www.boost.org/)
