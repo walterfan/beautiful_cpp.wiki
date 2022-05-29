@@ -3,6 +3,7 @@ Welcome to the beautiful_cpp wiki!
 # Modern C++ is different
 
 * [Functional Programming in C++](Functional-Programming-in-Cplusplus)
+* [Modern C++ FAQ](modern-cpp-faq)
 
 # Beautifule library
 
