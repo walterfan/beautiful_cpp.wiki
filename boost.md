@@ -1,4 +1,4 @@
-# Rationale 基于原理
+# Rationale 基本原理
 
 refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/rationale.html
 
@@ -26,7 +26,7 @@ Boost.Asio 库适用于使用 C++ 进行系统编程的程序员，这些程序�
 # 核心概念和功能
 refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core.html
 
-* [Basic Boost.Asio Anatomy](basics-boost-asio-anatomy)
+* [Boost.Asio 基本结构](basics-boost-asio-anatomy)
 * [The Proactor Design Pattern: Concurrency Without Threads](proactor-design-pattern)
 * [Threads and Boost.Asio](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/threads.html)
 * [Strands: Use Threads Without Explicit Locking](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/strands.html)
