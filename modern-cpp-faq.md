@@ -1,5 +1,6 @@
 # what's the usage of std::visit?
-from stackflow
+* https://en.cppreference.com/w/cpp/utility/variant/visit
+* stackflow
 
 ```
 #include <variant>
