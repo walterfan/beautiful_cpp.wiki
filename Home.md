@@ -7,7 +7,7 @@ Welcome to the beautiful_cpp wiki!
 
 # Beautifule library
 
-* [boost](https://www.boost.org/)
+* [boost](boost)
 * [rapidjson](https://rapidjson.org/)
 * [poco](https://pocoproject.org/)
 * [yaml-cpp](https://github.com/jbeder/yaml-cpp)
