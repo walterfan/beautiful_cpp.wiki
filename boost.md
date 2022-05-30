@@ -1,8 +1,6 @@
-# Rationale
+# Rationale 基于原理
 
 refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/rationale.html
-
-## 基本原理
 
 大多数程序都以某种方式与外界交互，无论是通过文件、网络、串行电缆还是控制台。有时，与网络一样，单个 I/O 操作可能需要很长时间才能完成。这对应用程序开发提出了特殊的挑战。
 
@@ -24,3 +22,21 @@ Boost.Asio 库适用于使用 C++ 进行系统编程的程序员，这些程序�
 
 * 进一步抽象的基础。该库应允许开发提供更高抽象级别的其他库。例如，HTTP 等常用协议的实现。
 尽管 Boost.Asio 一开始主要关注网络，但它的异步 I/O 概念已经扩展到包括其他操作系统资源，例如串行端口、文件描述符等。
+
+# 核心概念和功能
+refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core.html
+
+[Basic Boost.Asio Anatomy](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/basics.html)
+[The Proactor Design Pattern: Concurrency Without Threads](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/async.html)
+[Threads and Boost.Asio](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/threads.html)
+[Strands: Use Threads Without Explicit Locking](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/strands.html)
+[Buffers](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/buffers.html)
+[Streams, Short Reads and Short Writes](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/streams.html)
+[Reactor-Style Operations](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/reactor.html)
+[Line-Based Operations](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/line_based.html)
+[Custom Memory Allocation](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/allocation.html)
+[Handler Tracking](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/handler_tracking.html)
+[Concurrency Hints](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/concurrency_hint.html)
+[Stackless Coroutines](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/coroutine.html)
+[Stackful Coroutines](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/spawn.html)
+[Coroutines TS Support](https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/core/coroutines_ts.html)
