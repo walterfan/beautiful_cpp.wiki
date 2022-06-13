@@ -1,4 +1,10 @@
-# what's the usage of std::visit?
+# Memory
+## Why do we need enable_shared_from_this
+if you expose a this pointer, that is dangerous, but if you want to expose the shared_ptr<T>, the class's member function cannot know the shared_ptr that wrap itself.
+
+
+# Libaries
+## what's the usage of std::visit?
 * https://en.cppreference.com/w/cpp/utility/variant/visit
 * stackflow
 
