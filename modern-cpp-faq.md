@@ -1,6 +1,6 @@
 # Memory
 ## Why do we need enable_shared_from_this
-if you expose a this pointer, that is dangerous, but if you want to expose the shared_ptr<T>, the class's member function cannot know the shared_ptr that wrap itself.
+if you expose a this pointer, that is dangerous, but if you want to expose the shared_ptr<T>, the class's member function cannot know the shared_ptr that wrap itself. And you must not return `shared_ptr<T>(this)`, because it will cause double deletion.
 
 
 # Libaries
