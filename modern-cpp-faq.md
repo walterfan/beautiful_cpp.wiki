@@ -4,6 +4,26 @@ if you expose a this pointer, that is dangerous, but if you want to expose the s
 
 
 # Libaries
+## Go through map
+
+```
+//c++98
+for (it = symbolTable.begin(); it != symbolTable.end(); it++)
+{
+    std::cout << it->first  << ':' << it->second  << std::endl;
+}
+//c++11
+for (auto const& x : symbolTable)
+{
+    std::cout << x.first   << ':' << x.second << std::endl;
+}
+//c++17
+for (auto const& [key, val] : one_map)
+{
+    std::cout << key   << ':'   << val << std::endl;
+}
+```
+
 ## what's the usage of std::visit?
 * https://en.cppreference.com/w/cpp/utility/variant/visit
 * stackflow
