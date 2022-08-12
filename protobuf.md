@@ -1,5 +1,6 @@
 # Install
 
+* [Install by cmake](https://github.com/protocolbuffers/protobuf/blob/main/cmake/README.md)
 
 ```
 git clone -b [release_tag] https://github.com/protocolbuffers/protobuf.git
