@@ -8,6 +8,8 @@ Welcome to the beautiful_cpp wiki!
 # Beautifule library
 
 * [boost](boost)
+* [protobuf](protobuf)
+
 * [rapidjson](https://rapidjson.org/)
 * [poco](https://pocoproject.org/)
 * [yaml-cpp](https://github.com/jbeder/yaml-cpp)
