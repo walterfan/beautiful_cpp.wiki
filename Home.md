@@ -7,7 +7,7 @@ Welcome to the beautiful_cpp wiki!
 
 # Beautifule library
 
-* [boost](boost)
+* [boost](boost): [boost-asio](boost-asio)
 * [protobuf](protobuf)
 
 * [rapidjson](https://rapidjson.org/)
