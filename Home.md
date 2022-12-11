@@ -4,6 +4,7 @@ Welcome to the beautiful_cpp wiki!
 
 * [Functional Programming in C++](Functional-Programming-in-Cplusplus)
 * [Modern C++ FAQ](modern-cpp-faq)
+* [tuple](tuple)
 
 # Beautifule library
 
