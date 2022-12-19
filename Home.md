@@ -7,7 +7,7 @@ Welcome to the beautiful_cpp wiki!
 * [tuple](tuple)
 
 ## Effective Modern C++
-1. [tempalte parameter](tempalte-parameter)
+1. [template type deduction]( template-type-deduction)
 
 # Beautifule library
 
