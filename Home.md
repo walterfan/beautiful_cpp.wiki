@@ -6,6 +6,9 @@ Welcome to the beautiful_cpp wiki!
 * [Modern C++ FAQ](modern-cpp-faq)
 * [tuple](tuple)
 
+## Effective Modern C++
+1. [tempalte parameter](tempalte parameter)
+
 # Beautifule library
 
 * [boost](boost): [boost-asio](boost-asio)
