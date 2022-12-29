@@ -1,9 +1,7 @@
-- Learning notes of boost asio documentation
+- Learning notes of boost asio documentation, refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/rationale.html
 
 # Overview
 ## 1. Rationale 基本原理
-
-refer to https://www.boost.org/doc/libs/1_75_0/doc/html/boost_asio/overview/rationale.html
 
 大多数程序都以某种方式与外界交互，无论是通过文件、网络、串行电缆还是控制台。有时，与网络一样，单个 I/O 操作可能需要很长时间才能完成。这对应用程序开发提出了特殊的挑战。
 
