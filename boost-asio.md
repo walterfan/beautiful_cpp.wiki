@@ -13,6 +13,9 @@
 5. I/O execution context 转换操作系统错误为 boost::system::error_code
 6. I/O Object 抛出一个属于 boost::system::system_error 的异常
 
+![](https://user-images.githubusercontent.com/260126/209961534-1c4a604f-a6e0-4a52-9afa-4e431ba1139e.png)
+
+
 ## 异步连接的时序
 
 1. 调用 I/O Object 来初始化连接操作
@@ -22,6 +25,10 @@
 5. 当使用 io_context 作为 I/O execution context, 你的程序需要调用 `io_context::run()` 或它的其他类似的成员函数来获取想要的结果
 如果有未完成的异步操作，调用 `io_context::run()` 会阻塞， 所有一旦你启动了你的第一个异步操作，通常就要调用 `io_context::run()`。
 6. 在`io_context::run()` 调用中，I/O execution context 将结果从队列中取出，将其翻译为 error_code, 并传递给你的 completion handler
+
+![](https://user-images.githubusercontent.com/260126/209961577-00076326-8db7-49e7-987d-fdc34683a7ce.png)
+
+![](https://user-images.githubusercontent.com/260126/209961614-ea17a390-43ff-437a-b0a7-eb31fa85171b.png)
 
 # 异步模式
 
