@@ -17,7 +17,7 @@ Welcome to the beautiful_cpp wiki!
 # Beautifule library
 
 * [boost](boost): 
-
+* [boost-asio](boost-asio)
   - [boost asio overview](boost-asio-overview)
   - [boost asio tutorial](boost-asio-tutorial)
 
