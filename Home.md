@@ -22,11 +22,9 @@ Welcome to the beautiful_cpp wiki!
   - [boost asio tutorial](boost-asio-tutorial)
 
 * [protobuf](protobuf)
-
-* [rapidjson](https://rapidjson.org/)
+* [rapidjson](https://rapidjson.org/): [rapidjson-tips](rapidjson-tips)
 * [poco](https://pocoproject.org/)
 * [yaml-cpp](https://github.com/jbeder/yaml-cpp)
-
 * [webrtc](https://chromium.googlesource.com/external/webrtc)
 * [libsrtp](https://github.com/cisco/libsrtp)
 
