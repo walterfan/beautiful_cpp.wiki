@@ -1,5 +1,21 @@
 Welcome to the beautiful_cpp wiki!
 
+# C++ Tools
+# clang
+```
+sudo apt update
+sudo apt install clang
+```
+# g++ 10
+
+```
+sudo apt update
+sudo apt install g++-10
+sudo update-alternatives --remove-all g++
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 30
+sudo update-alternatives --config g++
+```
+
 # C++ Basic
 
 * [tuple](tuple)
