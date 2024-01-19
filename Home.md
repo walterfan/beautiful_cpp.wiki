@@ -44,6 +44,9 @@ sudo update-alternatives --config g++
 * [webrtc](https://chromium.googlesource.com/external/webrtc)
 * [libsrtp](https://github.com/cisco/libsrtp)
 
+# Lambda
+* refer to https://en.cppreference.com/w/cpp/language/lambda
+
 # Good books
 
 * [Essential C++](essential-cpp)
